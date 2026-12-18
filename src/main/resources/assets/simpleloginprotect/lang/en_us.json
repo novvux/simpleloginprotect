@@ -1,0 +1,10 @@
+{
+  "message.simpleloginprotect.protected": "You are protected from damage until you move.",
+  "message.simpleloginprotect.expired": "Damage protection ended.",
+
+  "simpleloginprotect.configuration.title": "Simple Login Protect Configs",
+  "simpleloginprotect.configuration.section.simpleloginprotect.common.toml": "Simple Login Protect Configs",
+  "simpleloginprotect.configuration.section.simpleloginprotect.common.toml.title": "Simple Login Protect Configs",
+  "simpleloginprotect.configuration.maxProtectionSeconds": "Max Protection Seconds",
+  "simpleloginprotect.configuration.notifyPlayer": "Notify Player"
+}
